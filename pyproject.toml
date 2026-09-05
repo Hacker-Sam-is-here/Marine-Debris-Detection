@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marine-debris-grouped-cv"
+version = "1.0.0"
+description = "Grouped vs. random cross-validation and split-leakage evaluation for YOLOv8m marine debris detection on NASA PlanetScope imagery."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Sameer Pasi" },
+    { name = "Priyanshu Attri" },
+    { name = "Kavish Sethi" },
+]
+keywords = [
+    "marine-debris",
+    "remote-sensing",
+    "planetscope",
+    "yolov8",
+    "cross-validation",
+    "data-leakage",
+    "object-detection",
+]
+dependencies = [
+    "ultralytics>=8.0.0",
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "pillow>=9.5.0",
+    "pyyaml>=6.0",
+    "opencv-python-headless>=4.8.0",
+    "matplotlib>=3.7.0",
+    "pycocotools>=2.0.6",
+    "scipy>=1.10.0",
+    "global-land-mask>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

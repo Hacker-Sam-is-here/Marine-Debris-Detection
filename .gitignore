@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw downloaded data, generated YOLO datasets, and training runs
+dataset_raw/
+data/raw/
+data/processed/
+work/
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
