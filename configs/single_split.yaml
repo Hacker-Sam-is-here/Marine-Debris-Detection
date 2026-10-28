@@ -1,0 +1,29 @@
+# Single 80/10/10 random vs. scene-grouped split experiment (Paper Table I & III)
+dataset:
+  azure_base: "https://radiantearth.blob.core.windows.net/mlhub"
+  prefix: "nasa-marine-debris"
+  tile_size: 256
+  preferred_extensions: [".jpg", ".jpeg", ".png", ".tif", ".tiff"]
+
+split:
+  seed: 42
+  ratio:
+    train: 0.80
+    val: 0.10
+    test: 0.10
+  group_mode: "scene"   # "scene" (date_time_satelliteID, 43 scenes) or "pass_group" (date_satellite, 27 passes)
+  trials: 2000
+
+training:
+  model_weights: "yolov8m.pt"
+  epochs: 100
+  imgsz: 640
+  batch: 8
+  seeds: [0, 1, 2]
+  run_320_baseline: true
+  batch_320: 16
+
+evaluation:
+  conf: 0.001
+  iou: 0.70
+  batch: 16
