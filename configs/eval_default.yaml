@@ -1,0 +1,12 @@
+# Post-hoc evaluation settings (box-size quartiles, per-scene breakdown, .jpg vs .tif, FP export)
+evaluation:
+  conf: 0.001
+  iou: 0.70
+  imgsz: 640
+  batch: 16
+  tile_size: 256
+  size_bins_requested: [0, 3, 9, 20, 9999]
+  size_labels_requested: ["<3 px", "3-9 px", "9-20 px", ">20 px"]
+  use_quartile_bins: true
+  fp_model: "scene_640_seed0"
+  fp_crop_scale: 3
