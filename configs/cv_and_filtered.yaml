@@ -1,0 +1,33 @@
+# 5-fold grouped vs. random CV and heuristic-filtering experiment (Paper Table II & VI)
+dataset:
+  azure_base: "https://radiantearth.blob.core.windows.net/mlhub"
+  prefix: "nasa-marine-debris"
+  tile_size: 256
+  preferred_extensions: [".jpg", ".jpeg", ".png", ".tif", ".tiff"]
+
+cv:
+  n_folds: 5
+  split_seed: 42
+  cv_seed: 0
+  val_fraction: 0.125
+  group_trials: 3000
+  val_trials: 500
+  save_cv_weights: false
+
+filter:
+  small_px: 43.0
+  use_coast_filter: true
+  coast_buffer_tiles: 1.0
+  filtered_seeds: [0]
+
+training:
+  model_weights: "yolov8m.pt"
+  epochs: 100
+  imgsz: 640
+  batch: 8
+  stagger_seconds: 90
+
+evaluation:
+  conf: 0.001
+  iou: 0.70
+  batch: 16
