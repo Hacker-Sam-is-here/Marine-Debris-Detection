@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this codebase or findings in your research, please cite the paper below."
+title: "How Much Does a Random Split Overstate Marine Debris Detection? Grouped Versus Random Cross-Validation on PlanetScope Imagery"
+authors:
+  - family-names: Pasi
+    given-names: Sameer
+    affiliation: IIIT-Delhi
+  - family-names: Attri
+    given-names: Priyanshu
+    affiliation: IIIT-Delhi
+  - family-names: Sethi
+    given-names: Kavish
+keywords:
+  - marine debris detection
+  - PlanetScope
+  - grouped cross-validation
+  - spatial autocorrelation
+  - data leakage
+  - YOLOv8
